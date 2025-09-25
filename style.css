@@ -331,7 +331,24 @@ button[type="submit"] {
 button[type="submit"]:hover {
     background-color: var(--cor-destaque);
 }
+/* Fundo de Produtos: Roxo Azulado */
+#produtos {
+    background-color: #8A2BE2; /* Roxo Azulado (Blue Violet) */
+}
 
+/* Fundo de Promoções: Azul Forte (cor-primaria) */
+#promocoes {
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto-claro); /* Garante que o texto fique branco no fundo azul */
+}
+/* Altera a cor dos títulos dentro da seção de promoções para branco */
+#promocoes h1, #promocoes h2, #promocoes h3 {
+    color: var(--cor-texto-claro);
+}
+/* Fundo do Blog: Cinza Claro (Branco mais escuro) */
+#blog {
+    background-color: #6fb0e5;
+}
 /* Responsividade para o formulário */
 @media (max-width: 768px) {
     .form-grid {
