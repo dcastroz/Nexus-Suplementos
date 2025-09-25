@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Nexus Suplementos</title>
+    <link rel="icon" href="imagens/logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Roboto:wght@400;700&family=Lato:wght@300;400&family=Montserrat:wght@500&family=Poppins:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">NEXUS</a>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="nav-link">Início</a></li>
+                    <li><a href="produtos.html" class="nav-link">Produtos</a></li>
+                    <li><a href="promocoes.html" class="nav-link">Promoções</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="contato.html" class="nav-link active">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <body>
+    <header>...</header>
+
+    <main>
+        <section id="contato" class="section-gray">
+            <div class="container">
+                <h2>Fale Conosco</h2>
+                <p>Preencha o formulário</p>
+            </div>
+        </section>
+    </main>
+    
+    <footer>...</footer>
+</body>
+
+                <form action="#" method="POST">
+                    <fieldset>
+                        <legend>Informações Pessoais</legend>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="nome">Nome:</label>
+                                <input type="text" id="nome" name="nome" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="sobrenome">Sobrenome:</label>
+                                <input type="text" id="sobrenome" name="sobrenome" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">E-mail:</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="telefone">Telefone:</label>
+                                <input type="tel" id="telefone" name="telefone" placeholder="(XX) XXXXX-XXXX">
+                            </div>
+                            <div class="form-group">
+                                <label for="nascimento">Data de Nascimento:</label>
+                                <input type="date" id="nascimento" name="nascimento">
+                            </div>
+                            <div class="form-group">
+                                <label>Gênero:</label>
+                                <div class="radio-group"><input type="radio" id="masc" name="genero" value="masculino"><label for="masc">Masculino</label></div>
+                                <div class="radio-group"><input type="radio" id="fem" name="genero" value="feminino"><label for="fem">Feminino</label></div>
+                                <div class="radio-group"><input type="radio" id="outro" name="genero" value="outro"><label for="outro">Outro</label></div>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Detalhes da Conta</legend>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="username">Nome de Usuário:</label>
+                                <input type="text" id="username" name="username" minlength="5">
+                            </div>
+                            <div class="form-group">
+                                <label for="senha">Senha:</label>
+                                <input type="password" id="senha" name="senha" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="confirma_senha">Confirmar Senha:</label>
+                                <input type="password" id="confirma_senha" name="confirma_senha" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="cor_perfil">Cor Favorita para o Perfil:</label>
+                                <input type="color" id="cor_perfil" name="cor_perfil" value="#0056b3">
+                            </div>
+                        </div>
+                    </fieldset>
+                    
+                    <fieldset>
+                        <legend>Sua Mensagem</legend>
+                        <div class="form-grid">
+                            <div class="form-group full-width">
+                                <label for="assunto">Assunto:</label>
+                                <select id="assunto" name="assunto">
+                                    <option value="duvida">Dúvida sobre Produto</option>
+                                    <option value="pedido">Problema com Pedido</option>
+                                    <option value="sugestao">Sugestão</option>
+                                    <option value="outro">Outro</option>
+                                </select>
+                            </div>
+                            <div class="form-group full-width">
+                                <label for="mensagem">Mensagem:</label>
+                                <textarea id="mensagem" name="mensagem" rows="6" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="avaliacao">Sua avaliação (0 a 10):</label>
+                                <input type="range" id="avaliacao" name="avaliacao" min="0" max="10" step="1">
+                            </div>
+                            <div class="form-group">
+                                <label for="horario_contato">Melhor horário para contato:</label>
+                                <input type="time" id="horario_contato" name="horario_contato">
+                            </div>
+                            <div class="form-group">
+                                <label for="anexo">Anexar arquivo:</label>
+                                <input type="file" id="anexo" name="anexo">
+                            </div>
+                            <div class="form-group">
+                                <label for="website">Seu site (opcional):</label>
+                                <input type="url" id="website" name="website">
+                            </div>
+                            <div class="form-group full-width">
+                                <label>Seus interesses:</label>
+                                <div class="checkbox-group"><input type="checkbox" id="hipertrofia" name="interesses" value="hipertrofia"><label for="hipertrofia">Hipertrofia</label></div>
+                                <div class="checkbox-group"><input type="checkbox" id="emagrecimento" name="interesses" value="emagrecimento"><label for="emagrecimento">Emagrecimento</label></div>
+                                <div class="checkbox-group"><input type="checkbox" id="performance" name="interesses" value="performance"><label for="performance">Performance</label></div>
+                            </div>
+                            <div class="form-group full-width">
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="newsletter" name="newsletter" checked>
+                                    <label for="newsletter">Desejo receber novidades e promoções por e-mail.</label>
+                                </div>
+                                <div class="checkbox-group">
+                                    <input type="checkbox" id="termos" name="termos" required>
+                                    <label for="termos">Li e concordo com os termos de serviço.</label>
+                                </div>
+                            </div>
+                            <div class="form-group full-width">
+                                <button type="submit">Enviar Mensagem</button>
+                            </div>
+                        </div>
+                    </fieldset>
+                </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-div">
+                <h4>Navegação</h4>
+                <a href="index.html">Início</a>
+                <a href="produtos.html">Produtos</a>
+                <a href="promocoes.html">Promoções</a>
+                <a href="contato.html">Contato</a>
+            </div>
+            <div class="footer-div">
+                <h4>Siga-nos</h4>
+                <div class="social-icons">
+                    <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://youtube.com" target="_blank" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                    <a href="https://whatsapp.com" target="_blank" aria-label="Whatsapp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Nexus Suplementos. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
